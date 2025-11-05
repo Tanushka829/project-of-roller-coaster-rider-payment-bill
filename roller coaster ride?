@@ -1,0 +1,23 @@
+print("Welcome to the rollercoaster !!")
+
+height = int(input("Enter your height(cm): "))
+if height>=120:
+    print("You can ride the rollercoaster !")
+    age= int(input("Enter your age:"))
+    if age>=18:
+        bill= 12
+        print("Payment is 12$")
+    elif 12<=age<18:
+        bill=7
+        print("payment is 7$")
+    else:
+        bill=5
+        print("payment is 5$")
+    photos = (input("do you want photos? Type 'y' for yes and 'n' for no. "))
+    if photos == "y":
+        bill += 3
+    print("payment is 3$")
+    print("your total bill is:",bill)
+
+else:print("Sorry, you cannot ride rollercoaster.")
+
